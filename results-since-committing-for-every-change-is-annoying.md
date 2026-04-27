@@ -12,4 +12,4 @@ Current progress (on an Cortex-X2):
 | Mix FADD/FMUL  | 3.80         | 2.5          | 4               | 95           | 10/4 = 2.5; Interleaving helps slightly             |
 | Mix FADD/FMLA  | 4        | 2.5          | 4               | 100           | 10/4 = 2.5; Interleaving helps slightly; needs FMLA first            |
 | Mix FMUL/FMLA  | 4         | 2.5          | 4               | 100          | 10/4 = 2.5; Interleaving doesn't help; needs FMLA first            |
-| 2:1 mix Add/VAdd  | 5.78         | 4.22          | 6               | 96           | Unknown (latency?); needs 16 independent scalar registers; core width bottlenecked          |
+| 2:1 mix Add/VAdd  | 5.78         | 4.22          | 6               | 96           | Unknown (latency?); needs 16 independent scalar registers          |
