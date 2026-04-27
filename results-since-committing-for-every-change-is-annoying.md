@@ -2,7 +2,7 @@ I'm trying to fix arm_instructionrate to fully eliminate the latency bottleneck 
 
 Current progress (on an Cortex-X2):
 
-| Type           | Reported IPC | Original IPC | Theoretical IPC | Saturation % | Reason for bottlenecks |
+| Type           | Reported IPC | Original IPC | Theoretical IPC | Saturation % | Comments |
 |----------------|--------------|--------------|-----------------|--------------|------------------------|
 | VAdd           | 4            | 2.5          | 4               | 100          | 5/2 = 2.5              |
 | VMul           | 2            | 1.25         | 2               | 100          | 5/4 = 1.25             |
