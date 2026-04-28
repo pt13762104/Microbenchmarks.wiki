@@ -9,6 +9,7 @@ Current progress (on an Cortex-X2):
 | FMLA/FADD/FMUL | 4            | 2.5          | 4               | 100          | 5/2 = 10/4 = 2.5       |
 | Add/XOR        | 3.88         | 3.44         | 4               | 97           | Unknown                |
 | Mix VAdd/VMul  | 4         | 1.67         | 4          |100          | 5/3 = 1.67; Needs interleaving            |
+| Mix FADD/VAdd  | 3.69         | 2.5        | 4               | 92          | Reversing doesn't help |
 | Mix FADD/FMUL  | 3.86         | 2.5          | 4               | 97       | 10/4 = 2.5; Interleaving helps slightly; needs FADD first             |
 | Mix FADD/FMLA  | 4        | 2.5          | 4               | 100           | 10/4 = 2.5; Interleaving helps slightly; needs FMLA first            |
 | Mix FMUL/FMLA  | 4         | 2.5          | 4               | 100          | 10/4 = 2.5; Interleaving doesn't help; needs FMLA first            |
