@@ -16,7 +16,7 @@ Current progress (on an Cortex-X2):
 | Mix FMUL/FMLA  | 4         | 2.5          | 4               | 100          | 10/4 = 2.5; Interleaving doesn't help; needs FMLA first            |
 | Mix FMUL/VMul  | 4         | 1.25          | 4               | 100          | 5/4 = 1.25 |
 | Mix Mul/VMul  | 4         | 2.5        | 4               | 100          | 5/2 = 2.5 |
-| 2:1 Mix Branch/VAdd  | 5.67         | 3.76        | 6               | 95         | Latency bottlenecked (old code)? |
+| 1:2 Mix Branch/VAdd  | 5.67         | 3.76        | 6               | 95         | Latency bottlenecked (old code)? |
 | Mix Branch/VMul  | 3.90         | 2.5        | 4               | 98         | 5/2 = 2.5 |
 | 1:1 mix Add/VAdd  | 7.68       | 4          | 8              | 96           | Doesn't seem to be renamer-width bottlenecked, maybe the core just discarded or fused it   |
 | 2:1 mix Add/VAdd  | 5.80       | 4.22          | 6               | 97           | Unknown (latency?); needs 16 independent scalar registers          |
